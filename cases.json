@@ -1,0 +1,129 @@
+[
+  [
+    {
+      "project": "a",
+      "query": "render",
+      "notes": [
+        {
+          "id": "1",
+          "project": "a",
+          "text": "Render scene",
+          "verified": true
+        },
+        {
+          "id": "2",
+          "project": "b",
+          "text": "render",
+          "verified": true
+        }
+      ],
+      "limit": 5
+    },
+    {
+      "results": [
+        {
+          "id": "1",
+          "verified": true,
+          "text": "Render scene"
+        }
+      ]
+    }
+  ],
+  [
+    {
+      "project": "a",
+      "query": "render",
+      "notes": [
+        {
+          "id": "1",
+          "project": "a",
+          "text": "render",
+          "verified": false
+        },
+        {
+          "id": "2",
+          "project": "a",
+          "text": "render",
+          "verified": true
+        }
+      ],
+      "limit": 1
+    },
+    {
+      "results": [
+        {
+          "id": "2",
+          "verified": true,
+          "text": "render"
+        }
+      ]
+    }
+  ],
+  [
+    {
+      "project": "a",
+      "query": "foo",
+      "notes": [],
+      "limit": 5
+    },
+    {
+      "results": []
+    }
+  ],
+  [
+    {
+      "project": "a",
+      "query": "foo",
+      "notes": [
+        {
+          "id": "1",
+          "project": "a",
+          "text": "password=demo",
+          "verified": true
+        }
+      ],
+      "limit": 5
+    },
+    null
+  ],
+  [
+    {
+      "project": "a",
+      "query": "foo",
+      "notes": [
+        {
+          "id": "1",
+          "project": "a",
+          "text": "foo",
+          "verified": true
+        },
+        {
+          "id": "1",
+          "project": "b",
+          "text": "foo",
+          "verified": true
+        }
+      ],
+      "limit": 5
+    },
+    null
+  ],
+  [
+    {
+      "project": "a",
+      "query": "!!!",
+      "notes": [],
+      "limit": 5
+    },
+    null
+  ],
+  [
+    {
+      "project": "a",
+      "query": "foo",
+      "notes": [],
+      "limit": 0
+    },
+    null
+  ]
+]

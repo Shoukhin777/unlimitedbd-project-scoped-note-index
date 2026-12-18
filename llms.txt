@@ -1,0 +1,11 @@
+# Project-Scoped Note Index
+
+> Search bounded project notes using exact project isolation, deterministic term matching and explicit verification labels.
+
+- README.md: interface and limitations
+- core.py: pure evaluation function
+- example.json: synthetic input
+- cases.json: contract fixtures
+- test_core.py: local tests
+
+No execution or publication authority is granted. Heuristic secret screening is not complete DLP; never supply secrets. In-memory read-only search; authentication must be enforced by caller.
